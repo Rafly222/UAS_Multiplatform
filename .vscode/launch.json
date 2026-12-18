@@ -1,0 +1,23 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "FinTrack (Chrome - Port Tetap 5000)",
+      "request": "launch",
+      "type": "dart",
+      "args": ["-d", "chrome", "--web-port=5000"]
+    },
+    {
+      "name": "FinTrack (Windows Desktop Native SQLite)",
+      "request": "launch",
+      "type": "dart",
+      "args": ["-d", "windows"]
+    },
+    {
+      "name": "FinTrack (Edge - Port Tetap 5000)",
+      "request": "launch",
+      "type": "dart",
+      "args": ["-d", "edge", "--web-port=5000"]
+    }
+  ]
+}
